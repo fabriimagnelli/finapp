@@ -1,7 +1,23 @@
-export default function HomePage() {
+import { redirect } from 'next/navigation';
+import { getAuthorizedSession } from '@/lib/auth/session';
+import { getRepositoryForSession } from '@/lib/store/repository';
+import { DashboardClient } from '@/components/DashboardClient';
+
+export const dynamic = 'force-dynamic';
+
+export default async function HomePage() {
+  const check = await getAuthorizedSession();
+  if (!check.ok) {
+    redirect('/login');
+  }
+
+  const repo = getRepositoryForSession(check.session);
+  const initialState = await repo.getState(check.session.userId);
+
   return (
-    <main className="min-h-screen bg-bg text-ink p-6">
-      <h1 className="font-display text-2xl font-extrabold">FinzApp</h1>
-    </main>
+    <DashboardClient
+      userEmail={check.session.email}
+      initialState={initialState}
+    />
   );
 }
