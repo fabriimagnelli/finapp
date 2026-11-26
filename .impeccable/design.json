@@ -1,0 +1,973 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-11-26T14:56:00Z",
+  "title": "Design System: FinzApp",
+  "extensions": {
+    "colorMeta": {
+      "hero-bg": {
+        "role": "primary",
+        "displayName": "Yerba Hero",
+        "canonical": "#0E4D34",
+        "tonalRamp": [
+          "oklch(15% 0.075 161.5)",
+          "oklch(26% 0.075 161.5)",
+          "oklch(38% 0.075 161.5)",
+          "oklch(50% 0.075 161.5)",
+          "oklch(62% 0.075 161.5)",
+          "oklch(74% 0.075 161.5)",
+          "oklch(85% 0.075 161.5)",
+          "oklch(95% 0.075 161.5)"
+        ]
+      },
+      "hero-ink": {
+        "role": "primary",
+        "displayName": "Marfil Filete",
+        "canonical": "#F6EFD2",
+        "tonalRamp": [
+          "oklch(15% 0.039 95.9)",
+          "oklch(26% 0.039 95.9)",
+          "oklch(38% 0.039 95.9)",
+          "oklch(50% 0.039 95.9)",
+          "oklch(62% 0.039 95.9)",
+          "oklch(74% 0.039 95.9)",
+          "oklch(85% 0.039 95.9)",
+          "oklch(95% 0.039 95.9)"
+        ]
+      },
+      "hero-muted": {
+        "role": "primary",
+        "displayName": "Menta Suave Hero",
+        "canonical": "#CBE0D2",
+        "tonalRamp": [
+          "oklch(15% 0.029 156.6)",
+          "oklch(26% 0.029 156.6)",
+          "oklch(38% 0.029 156.6)",
+          "oklch(50% 0.029 156.6)",
+          "oklch(62% 0.029 156.6)",
+          "oklch(74% 0.029 156.6)",
+          "oklch(85% 0.029 156.6)",
+          "oklch(95% 0.029 156.6)"
+        ]
+      },
+      "hero-shadow": {
+        "role": "primary",
+        "displayName": "Sombra Yerba Profunda",
+        "canonical": "#062A1C",
+        "tonalRamp": [
+          "oklch(15% 0.049 163.1)",
+          "oklch(26% 0.049 163.1)",
+          "oklch(38% 0.049 163.1)",
+          "oklch(50% 0.049 163.1)",
+          "oklch(62% 0.049 163.1)",
+          "oklch(74% 0.049 163.1)",
+          "oklch(85% 0.049 163.1)",
+          "oklch(95% 0.049 163.1)"
+        ]
+      },
+      "positive": {
+        "role": "primary",
+        "displayName": "Verde Positivo",
+        "canonical": "#0D6B43",
+        "tonalRamp": [
+          "oklch(15% 0.104 158.2)",
+          "oklch(26% 0.104 158.2)",
+          "oklch(38% 0.104 158.2)",
+          "oklch(50% 0.104 158.2)",
+          "oklch(62% 0.104 158.2)",
+          "oklch(74% 0.104 158.2)",
+          "oklch(85% 0.104 158.2)",
+          "oklch(95% 0.104 158.2)"
+        ]
+      },
+      "positive-soft": {
+        "role": "primary",
+        "displayName": "Verde Positivo Suave",
+        "canonical": "#E1F3EA",
+        "tonalRamp": [
+          "oklch(15% 0.022 164.5)",
+          "oklch(26% 0.022 164.5)",
+          "oklch(38% 0.022 164.5)",
+          "oklch(50% 0.022 164.5)",
+          "oklch(62% 0.022 164.5)",
+          "oklch(74% 0.022 164.5)",
+          "oklch(85% 0.022 164.5)",
+          "oklch(95% 0.022 164.5)"
+        ]
+      },
+      "positive-on": {
+        "role": "primary",
+        "displayName": "Texto sobre Positivo",
+        "canonical": "#FFFFFF",
+        "tonalRamp": [
+          "oklch(15% 0.000 0.0)",
+          "oklch(26% 0.000 0.0)",
+          "oklch(38% 0.000 0.0)",
+          "oklch(50% 0.000 0.0)",
+          "oklch(62% 0.000 0.0)",
+          "oklch(74% 0.000 0.0)",
+          "oklch(85% 0.000 0.0)",
+          "oklch(95% 0.000 0.0)"
+        ]
+      },
+      "gold": {
+        "role": "secondary",
+        "displayName": "Oro Filete",
+        "canonical": "#E9B62A",
+        "tonalRamp": [
+          "oklch(15% 0.154 86.6)",
+          "oklch(26% 0.154 86.6)",
+          "oklch(38% 0.154 86.6)",
+          "oklch(50% 0.154 86.6)",
+          "oklch(62% 0.154 86.6)",
+          "oklch(74% 0.154 86.6)",
+          "oklch(85% 0.154 86.6)",
+          "oklch(95% 0.154 86.6)"
+        ]
+      },
+      "gold-soft": {
+        "role": "secondary",
+        "displayName": "Oro Suave",
+        "canonical": "#FDF4D7",
+        "tonalRamp": [
+          "oklch(15% 0.039 92.7)",
+          "oklch(26% 0.039 92.7)",
+          "oklch(38% 0.039 92.7)",
+          "oklch(50% 0.039 92.7)",
+          "oklch(62% 0.039 92.7)",
+          "oklch(74% 0.039 92.7)",
+          "oklch(85% 0.039 92.7)",
+          "oklch(95% 0.039 92.7)"
+        ]
+      },
+      "gold-ink": {
+        "role": "secondary",
+        "displayName": "Oro Tinta",
+        "canonical": "#7A5800",
+        "tonalRamp": [
+          "oklch(15% 0.100 82.4)",
+          "oklch(26% 0.100 82.4)",
+          "oklch(38% 0.100 82.4)",
+          "oklch(50% 0.100 82.4)",
+          "oklch(62% 0.100 82.4)",
+          "oklch(74% 0.100 82.4)",
+          "oklch(85% 0.100 82.4)",
+          "oklch(95% 0.100 82.4)"
+        ]
+      },
+      "gold-graphic": {
+        "role": "secondary",
+        "displayName": "Oro Gráfico",
+        "canonical": "#9A6E00",
+        "tonalRamp": [
+          "oklch(15% 0.117 80.8)",
+          "oklch(26% 0.117 80.8)",
+          "oklch(38% 0.117 80.8)",
+          "oklch(50% 0.117 80.8)",
+          "oklch(62% 0.117 80.8)",
+          "oklch(74% 0.117 80.8)",
+          "oklch(85% 0.117 80.8)",
+          "oklch(95% 0.117 80.8)"
+        ]
+      },
+      "gold-on": {
+        "role": "secondary",
+        "displayName": "Texto sobre Oro",
+        "canonical": "#10241A",
+        "tonalRamp": [
+          "oklch(15% 0.033 160.8)",
+          "oklch(26% 0.033 160.8)",
+          "oklch(38% 0.033 160.8)",
+          "oklch(50% 0.033 160.8)",
+          "oklch(62% 0.033 160.8)",
+          "oklch(74% 0.033 160.8)",
+          "oklch(85% 0.033 160.8)",
+          "oklch(95% 0.033 160.8)"
+        ]
+      },
+      "gold-stripe": {
+        "role": "secondary",
+        "displayName": "Oro Rayado (Reservado)",
+        "canonical": "#F7DC88",
+        "tonalRamp": [
+          "oklch(15% 0.108 92.2)",
+          "oklch(26% 0.108 92.2)",
+          "oklch(38% 0.108 92.2)",
+          "oklch(50% 0.108 92.2)",
+          "oklch(62% 0.108 92.2)",
+          "oklch(74% 0.108 92.2)",
+          "oklch(85% 0.108 92.2)",
+          "oklch(95% 0.108 92.2)"
+        ]
+      },
+      "crimson": {
+        "role": "tertiary",
+        "displayName": "Punzó",
+        "canonical": "#C8322B",
+        "tonalRamp": [
+          "oklch(15% 0.188 27.9)",
+          "oklch(26% 0.188 27.9)",
+          "oklch(38% 0.188 27.9)",
+          "oklch(50% 0.188 27.9)",
+          "oklch(62% 0.188 27.9)",
+          "oklch(74% 0.188 27.9)",
+          "oklch(85% 0.188 27.9)",
+          "oklch(95% 0.188 27.9)"
+        ]
+      },
+      "crimson-btn": {
+        "role": "tertiary",
+        "displayName": "Punzó Botón",
+        "canonical": "#C8322B",
+        "tonalRamp": [
+          "oklch(15% 0.188 27.9)",
+          "oklch(26% 0.188 27.9)",
+          "oklch(38% 0.188 27.9)",
+          "oklch(50% 0.188 27.9)",
+          "oklch(62% 0.188 27.9)",
+          "oklch(74% 0.188 27.9)",
+          "oklch(85% 0.188 27.9)",
+          "oklch(95% 0.188 27.9)"
+        ]
+      },
+      "crimson-soft": {
+        "role": "tertiary",
+        "displayName": "Punzó Suave",
+        "canonical": "#FCEAE9",
+        "tonalRamp": [
+          "oklch(15% 0.020 21.4)",
+          "oklch(26% 0.020 21.4)",
+          "oklch(38% 0.020 21.4)",
+          "oklch(50% 0.020 21.4)",
+          "oklch(62% 0.020 21.4)",
+          "oklch(74% 0.020 21.4)",
+          "oklch(85% 0.020 21.4)",
+          "oklch(95% 0.020 21.4)"
+        ]
+      },
+      "crimson-ink": {
+        "role": "tertiary",
+        "displayName": "Punzó Tinta",
+        "canonical": "#A6211B",
+        "tonalRamp": [
+          "oklch(15% 0.170 28.4)",
+          "oklch(26% 0.170 28.4)",
+          "oklch(38% 0.170 28.4)",
+          "oklch(50% 0.170 28.4)",
+          "oklch(62% 0.170 28.4)",
+          "oklch(74% 0.170 28.4)",
+          "oklch(85% 0.170 28.4)",
+          "oklch(95% 0.170 28.4)"
+        ]
+      },
+      "crimson-on": {
+        "role": "tertiary",
+        "displayName": "Texto sobre Punzó",
+        "canonical": "#FFFFFF",
+        "tonalRamp": [
+          "oklch(15% 0.000 0.0)",
+          "oklch(26% 0.000 0.0)",
+          "oklch(38% 0.000 0.0)",
+          "oklch(50% 0.000 0.0)",
+          "oklch(62% 0.000 0.0)",
+          "oklch(74% 0.000 0.0)",
+          "oklch(85% 0.000 0.0)",
+          "oklch(95% 0.000 0.0)"
+        ]
+      },
+      "crimson-shadow": {
+        "role": "tertiary",
+        "displayName": "Punzó Sombra",
+        "canonical": "#B92B25",
+        "tonalRamp": [
+          "oklch(15% 0.180 27.9)",
+          "oklch(26% 0.180 27.9)",
+          "oklch(38% 0.180 27.9)",
+          "oklch(50% 0.180 27.9)",
+          "oklch(62% 0.180 27.9)",
+          "oklch(74% 0.180 27.9)",
+          "oklch(85% 0.180 27.9)",
+          "oklch(95% 0.180 27.9)"
+        ]
+      },
+      "bg": {
+        "role": "neutral",
+        "displayName": "Papel Mate",
+        "canonical": "#EEF3EA",
+        "tonalRamp": [
+          "oklch(15% 0.013 130.8)",
+          "oklch(26% 0.013 130.8)",
+          "oklch(38% 0.013 130.8)",
+          "oklch(50% 0.013 130.8)",
+          "oklch(62% 0.013 130.8)",
+          "oklch(74% 0.013 130.8)",
+          "oklch(85% 0.013 130.8)",
+          "oklch(95% 0.013 130.8)"
+        ]
+      },
+      "surface": {
+        "role": "neutral",
+        "displayName": "Superficie Nítida",
+        "canonical": "#FFFFFF",
+        "tonalRamp": [
+          "oklch(15% 0.000 0.0)",
+          "oklch(26% 0.000 0.0)",
+          "oklch(38% 0.000 0.0)",
+          "oklch(50% 0.000 0.0)",
+          "oklch(62% 0.000 0.0)",
+          "oklch(74% 0.000 0.0)",
+          "oklch(85% 0.000 0.0)",
+          "oklch(95% 0.000 0.0)"
+        ]
+      },
+      "surface-subtle": {
+        "role": "neutral",
+        "displayName": "Superficie Sutil",
+        "canonical": "#F5F8F3",
+        "tonalRamp": [
+          "oklch(15% 0.007 132.4)",
+          "oklch(26% 0.007 132.4)",
+          "oklch(38% 0.007 132.4)",
+          "oklch(50% 0.007 132.4)",
+          "oklch(62% 0.007 132.4)",
+          "oklch(74% 0.007 132.4)",
+          "oklch(85% 0.007 132.4)",
+          "oklch(95% 0.007 132.4)"
+        ]
+      },
+      "ink": {
+        "role": "neutral",
+        "displayName": "Tinta Bosque",
+        "canonical": "#10241A",
+        "tonalRamp": [
+          "oklch(15% 0.033 160.8)",
+          "oklch(26% 0.033 160.8)",
+          "oklch(38% 0.033 160.8)",
+          "oklch(50% 0.033 160.8)",
+          "oklch(62% 0.033 160.8)",
+          "oklch(74% 0.033 160.8)",
+          "oklch(85% 0.033 160.8)",
+          "oklch(95% 0.033 160.8)"
+        ]
+      },
+      "ink-muted": {
+        "role": "neutral",
+        "displayName": "Tinta Atenuada",
+        "canonical": "#3C5647",
+        "tonalRamp": [
+          "oklch(15% 0.040 158.8)",
+          "oklch(26% 0.040 158.8)",
+          "oklch(38% 0.040 158.8)",
+          "oklch(50% 0.040 158.8)",
+          "oklch(62% 0.040 158.8)",
+          "oklch(74% 0.040 158.8)",
+          "oklch(85% 0.040 158.8)",
+          "oklch(95% 0.040 158.8)"
+        ]
+      },
+      "border": {
+        "role": "neutral",
+        "displayName": "Borde Papel",
+        "canonical": "#C8D5C5",
+        "tonalRamp": [
+          "oklch(15% 0.026 139.8)",
+          "oklch(26% 0.026 139.8)",
+          "oklch(38% 0.026 139.8)",
+          "oklch(50% 0.026 139.8)",
+          "oklch(62% 0.026 139.8)",
+          "oklch(74% 0.026 139.8)",
+          "oklch(85% 0.026 139.8)",
+          "oklch(95% 0.026 139.8)"
+        ]
+      },
+      "border-strong": {
+        "role": "neutral",
+        "displayName": "Borde Fuerte",
+        "canonical": "#173526",
+        "tonalRamp": [
+          "oklch(15% 0.046 160.1)",
+          "oklch(26% 0.046 160.1)",
+          "oklch(38% 0.046 160.1)",
+          "oklch(50% 0.046 160.1)",
+          "oklch(62% 0.046 160.1)",
+          "oklch(74% 0.046 160.1)",
+          "oklch(85% 0.046 160.1)",
+          "oklch(95% 0.046 160.1)"
+        ]
+      },
+      "scrim": {
+        "role": "neutral",
+        "displayName": "Velo Modal (Reservado)",
+        "canonical": "rgba(10, 26, 17, 0.56)",
+        "tonalRamp": [
+          "oklch(15% 0.025 157.8)",
+          "oklch(26% 0.025 157.8)",
+          "oklch(38% 0.025 157.8)",
+          "oklch(50% 0.025 157.8)",
+          "oklch(62% 0.025 157.8)",
+          "oklch(74% 0.025 157.8)",
+          "oklch(85% 0.025 157.8)",
+          "oklch(95% 0.025 157.8)"
+        ]
+      },
+      "hero-bg-dark": {
+        "role": "primary",
+        "displayName": "Yerba Hero Oscuro",
+        "canonical": "#0B3B28",
+        "tonalRamp": [
+          "oklch(15% 0.061 162.3)",
+          "oklch(26% 0.061 162.3)",
+          "oklch(38% 0.061 162.3)",
+          "oklch(50% 0.061 162.3)",
+          "oklch(62% 0.061 162.3)",
+          "oklch(74% 0.061 162.3)",
+          "oklch(85% 0.061 162.3)",
+          "oklch(95% 0.061 162.3)"
+        ]
+      },
+      "hero-muted-dark": {
+        "role": "primary",
+        "displayName": "Menta Hero Oscuro",
+        "canonical": "#B9D5C3",
+        "tonalRamp": [
+          "oklch(15% 0.039 157.3)",
+          "oklch(26% 0.039 157.3)",
+          "oklch(38% 0.039 157.3)",
+          "oklch(50% 0.039 157.3)",
+          "oklch(62% 0.039 157.3)",
+          "oklch(74% 0.039 157.3)",
+          "oklch(85% 0.039 157.3)",
+          "oklch(95% 0.039 157.3)"
+        ]
+      },
+      "hero-shadow-dark": {
+        "role": "primary",
+        "displayName": "Sombra Yerba Oscuro",
+        "canonical": "#041A11",
+        "tonalRamp": [
+          "oklch(15% 0.035 164.3)",
+          "oklch(26% 0.035 164.3)",
+          "oklch(38% 0.035 164.3)",
+          "oklch(50% 0.035 164.3)",
+          "oklch(62% 0.035 164.3)",
+          "oklch(74% 0.035 164.3)",
+          "oklch(85% 0.035 164.3)",
+          "oklch(95% 0.035 164.3)"
+        ]
+      },
+      "positive-dark": {
+        "role": "primary",
+        "displayName": "Verde Positivo Oscuro",
+        "canonical": "#52D69A",
+        "tonalRamp": [
+          "oklch(15% 0.145 160.4)",
+          "oklch(26% 0.145 160.4)",
+          "oklch(38% 0.145 160.4)",
+          "oklch(50% 0.145 160.4)",
+          "oklch(62% 0.145 160.4)",
+          "oklch(74% 0.145 160.4)",
+          "oklch(85% 0.145 160.4)",
+          "oklch(95% 0.145 160.4)"
+        ]
+      },
+      "positive-soft-dark": {
+        "role": "primary",
+        "displayName": "Verde Positivo Suave Oscuro",
+        "canonical": "#123324",
+        "tonalRamp": [
+          "oklch(15% 0.048 161.5)",
+          "oklch(26% 0.048 161.5)",
+          "oklch(38% 0.048 161.5)",
+          "oklch(50% 0.048 161.5)",
+          "oklch(62% 0.048 161.5)",
+          "oklch(74% 0.048 161.5)",
+          "oklch(85% 0.048 161.5)",
+          "oklch(95% 0.048 161.5)"
+        ]
+      },
+      "positive-on-dark": {
+        "role": "primary",
+        "displayName": "Texto sobre Positivo Oscuro",
+        "canonical": "#09140E",
+        "tonalRamp": [
+          "oklch(15% 0.020 159.6)",
+          "oklch(26% 0.020 159.6)",
+          "oklch(38% 0.020 159.6)",
+          "oklch(50% 0.020 159.6)",
+          "oklch(62% 0.020 159.6)",
+          "oklch(74% 0.020 159.6)",
+          "oklch(85% 0.020 159.6)",
+          "oklch(95% 0.020 159.6)"
+        ]
+      },
+      "gold-dark": {
+        "role": "secondary",
+        "displayName": "Oro Filete Oscuro",
+        "canonical": "#F0C446",
+        "tonalRamp": [
+          "oklch(15% 0.147 89.1)",
+          "oklch(26% 0.147 89.1)",
+          "oklch(38% 0.147 89.1)",
+          "oklch(50% 0.147 89.1)",
+          "oklch(62% 0.147 89.1)",
+          "oklch(74% 0.147 89.1)",
+          "oklch(85% 0.147 89.1)",
+          "oklch(95% 0.147 89.1)"
+        ]
+      },
+      "gold-soft-dark": {
+        "role": "secondary",
+        "displayName": "Oro Suave Oscuro",
+        "canonical": "#2B240E",
+        "tonalRamp": [
+          "oklch(15% 0.037 92.1)",
+          "oklch(26% 0.037 92.1)",
+          "oklch(38% 0.037 92.1)",
+          "oklch(50% 0.037 92.1)",
+          "oklch(62% 0.037 92.1)",
+          "oklch(74% 0.037 92.1)",
+          "oklch(85% 0.037 92.1)",
+          "oklch(95% 0.037 92.1)"
+        ]
+      },
+      "gold-ink-dark": {
+        "role": "secondary",
+        "displayName": "Oro Tinta Oscuro",
+        "canonical": "#F5CE5E",
+        "tonalRamp": [
+          "oklch(15% 0.137 90.0)",
+          "oklch(26% 0.137 90.0)",
+          "oklch(38% 0.137 90.0)",
+          "oklch(50% 0.137 90.0)",
+          "oklch(62% 0.137 90.0)",
+          "oklch(74% 0.137 90.0)",
+          "oklch(85% 0.137 90.0)",
+          "oklch(95% 0.137 90.0)"
+        ]
+      },
+      "gold-graphic-dark": {
+        "role": "secondary",
+        "displayName": "Oro Gráfico Oscuro",
+        "canonical": "#F0C446",
+        "tonalRamp": [
+          "oklch(15% 0.147 89.1)",
+          "oklch(26% 0.147 89.1)",
+          "oklch(38% 0.147 89.1)",
+          "oklch(50% 0.147 89.1)",
+          "oklch(62% 0.147 89.1)",
+          "oklch(74% 0.147 89.1)",
+          "oklch(85% 0.147 89.1)",
+          "oklch(95% 0.147 89.1)"
+        ]
+      },
+      "gold-on-dark": {
+        "role": "secondary",
+        "displayName": "Texto sobre Oro Oscuro",
+        "canonical": "#09140E",
+        "tonalRamp": [
+          "oklch(15% 0.020 159.6)",
+          "oklch(26% 0.020 159.6)",
+          "oklch(38% 0.020 159.6)",
+          "oklch(50% 0.020 159.6)",
+          "oklch(62% 0.020 159.6)",
+          "oklch(74% 0.020 159.6)",
+          "oklch(85% 0.020 159.6)",
+          "oklch(95% 0.020 159.6)"
+        ]
+      },
+      "gold-stripe-dark": {
+        "role": "secondary",
+        "displayName": "Oro Rayado Oscuro (Reservado)",
+        "canonical": "#806417",
+        "tonalRamp": [
+          "oklch(15% 0.097 87.3)",
+          "oklch(26% 0.097 87.3)",
+          "oklch(38% 0.097 87.3)",
+          "oklch(50% 0.097 87.3)",
+          "oklch(62% 0.097 87.3)",
+          "oklch(74% 0.097 87.3)",
+          "oklch(85% 0.097 87.3)",
+          "oklch(95% 0.097 87.3)"
+        ]
+      },
+      "crimson-dark": {
+        "role": "tertiary",
+        "displayName": "Punzó Oscuro",
+        "canonical": "#E8524A",
+        "tonalRamp": [
+          "oklch(15% 0.187 26.8)",
+          "oklch(26% 0.187 26.8)",
+          "oklch(38% 0.187 26.8)",
+          "oklch(50% 0.187 26.8)",
+          "oklch(62% 0.187 26.8)",
+          "oklch(74% 0.187 26.8)",
+          "oklch(85% 0.187 26.8)",
+          "oklch(95% 0.187 26.8)"
+        ]
+      },
+      "crimson-soft-dark": {
+        "role": "tertiary",
+        "displayName": "Punzó Suave Oscuro",
+        "canonical": "#2F1514",
+        "tonalRamp": [
+          "oklch(15% 0.043 23.2)",
+          "oklch(26% 0.043 23.2)",
+          "oklch(38% 0.043 23.2)",
+          "oklch(50% 0.043 23.2)",
+          "oklch(62% 0.043 23.2)",
+          "oklch(74% 0.043 23.2)",
+          "oklch(85% 0.043 23.2)",
+          "oklch(95% 0.043 23.2)"
+        ]
+      },
+      "crimson-ink-dark": {
+        "role": "tertiary",
+        "displayName": "Punzó Tinta Oscuro",
+        "canonical": "#F37B75",
+        "tonalRamp": [
+          "oklch(15% 0.148 24.4)",
+          "oklch(26% 0.148 24.4)",
+          "oklch(38% 0.148 24.4)",
+          "oklch(50% 0.148 24.4)",
+          "oklch(62% 0.148 24.4)",
+          "oklch(74% 0.148 24.4)",
+          "oklch(85% 0.148 24.4)",
+          "oklch(95% 0.148 24.4)"
+        ]
+      },
+      "crimson-shadow-dark": {
+        "role": "tertiary",
+        "displayName": "Punzó Sombra Oscuro",
+        "canonical": "#99221C",
+        "tonalRamp": [
+          "oklch(15% 0.156 28.2)",
+          "oklch(26% 0.156 28.2)",
+          "oklch(38% 0.156 28.2)",
+          "oklch(50% 0.156 28.2)",
+          "oklch(62% 0.156 28.2)",
+          "oklch(74% 0.156 28.2)",
+          "oklch(85% 0.156 28.2)",
+          "oklch(95% 0.156 28.2)"
+        ]
+      },
+      "bg-dark": {
+        "role": "neutral",
+        "displayName": "Tinta Nocturna",
+        "canonical": "#09140E",
+        "tonalRamp": [
+          "oklch(15% 0.020 159.6)",
+          "oklch(26% 0.020 159.6)",
+          "oklch(38% 0.020 159.6)",
+          "oklch(50% 0.020 159.6)",
+          "oklch(62% 0.020 159.6)",
+          "oklch(74% 0.020 159.6)",
+          "oklch(85% 0.020 159.6)",
+          "oklch(95% 0.020 159.6)"
+        ]
+      },
+      "surface-dark": {
+        "role": "neutral",
+        "displayName": "Superficie Oscura",
+        "canonical": "#12231A",
+        "tonalRamp": [
+          "oklch(15% 0.029 160.0)",
+          "oklch(26% 0.029 160.0)",
+          "oklch(38% 0.029 160.0)",
+          "oklch(50% 0.029 160.0)",
+          "oklch(62% 0.029 160.0)",
+          "oklch(74% 0.029 160.0)",
+          "oklch(85% 0.029 160.0)",
+          "oklch(95% 0.029 160.0)"
+        ]
+      },
+      "surface-subtle-dark": {
+        "role": "neutral",
+        "displayName": "Superficie Sutil Oscura",
+        "canonical": "#182E22",
+        "tonalRamp": [
+          "oklch(15% 0.036 159.0)",
+          "oklch(26% 0.036 159.0)",
+          "oklch(38% 0.036 159.0)",
+          "oklch(50% 0.036 159.0)",
+          "oklch(62% 0.036 159.0)",
+          "oklch(74% 0.036 159.0)",
+          "oklch(85% 0.036 159.0)",
+          "oklch(95% 0.036 159.0)"
+        ]
+      },
+      "ink-dark": {
+        "role": "neutral",
+        "displayName": "Tinta Clara",
+        "canonical": "#EEF4EE",
+        "tonalRamp": [
+          "oklch(15% 0.010 145.5)",
+          "oklch(26% 0.010 145.5)",
+          "oklch(38% 0.010 145.5)",
+          "oklch(50% 0.010 145.5)",
+          "oklch(62% 0.010 145.5)",
+          "oklch(74% 0.010 145.5)",
+          "oklch(85% 0.010 145.5)",
+          "oklch(95% 0.010 145.5)"
+        ]
+      },
+      "ink-muted-dark": {
+        "role": "neutral",
+        "displayName": "Tinta Atenuada Oscura",
+        "canonical": "#A4BFB0",
+        "tonalRamp": [
+          "oklch(15% 0.036 161.2)",
+          "oklch(26% 0.036 161.2)",
+          "oklch(38% 0.036 161.2)",
+          "oklch(50% 0.036 161.2)",
+          "oklch(62% 0.036 161.2)",
+          "oklch(74% 0.036 161.2)",
+          "oklch(85% 0.036 161.2)",
+          "oklch(95% 0.036 161.2)"
+        ]
+      },
+      "border-dark": {
+        "role": "neutral",
+        "displayName": "Borde Oscuro",
+        "canonical": "#254333",
+        "tonalRamp": [
+          "oklch(15% 0.046 159.5)",
+          "oklch(26% 0.046 159.5)",
+          "oklch(38% 0.046 159.5)",
+          "oklch(50% 0.046 159.5)",
+          "oklch(62% 0.046 159.5)",
+          "oklch(74% 0.046 159.5)",
+          "oklch(85% 0.046 159.5)",
+          "oklch(95% 0.046 159.5)"
+        ]
+      },
+      "border-strong-dark": {
+        "role": "neutral",
+        "displayName": "Borde Fuerte Oscuro",
+        "canonical": "#46765C",
+        "tonalRamp": [
+          "oklch(15% 0.067 159.2)",
+          "oklch(26% 0.067 159.2)",
+          "oklch(38% 0.067 159.2)",
+          "oklch(50% 0.067 159.2)",
+          "oklch(62% 0.067 159.2)",
+          "oklch(74% 0.067 159.2)",
+          "oklch(85% 0.067 159.2)",
+          "oklch(95% 0.067 159.2)"
+        ]
+      },
+      "scrim-dark": {
+        "role": "neutral",
+        "displayName": "Velo Modal Oscuro (Reservado)",
+        "canonical": "rgba(3, 8, 5, 0.72)",
+        "tonalRamp": [
+          "oklch(15% 0.015 157.0)",
+          "oklch(26% 0.015 157.0)",
+          "oklch(38% 0.015 157.0)",
+          "oklch(50% 0.015 157.0)",
+          "oklch(62% 0.015 157.0)",
+          "oklch(74% 0.015 157.0)",
+          "oklch(85% 0.015 157.0)",
+          "oklch(95% 0.015 157.0)"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display Hero",
+        "purpose": "Cifra única de saldo mensual disponible (.hero-amount) con tabular-nums y sombra fileteada."
+      },
+      "headline": {
+        "displayName": "Headline de Pantalla",
+        "purpose": "Títulos principales de vistas y hojas modales (.page-head h2, .login-hero h2, .sheet-head h2)."
+      },
+      "title": {
+        "displayName": "Título de Sección",
+        "purpose": "Encabezados de bloques (.sec-title, .hero-heading, .goal-head h3, .brand-lockup, .btn-primary)."
+      },
+      "body": {
+        "displayName": "Cuerpo UI",
+        "purpose": "Campos de texto, títulos e importes de movimientos y valores de formularios."
+      },
+      "label": {
+        "displayName": "Etiqueta y Metadato",
+        "purpose": "Chips, píldoras, badges de estado, subtítulos de fila, meses y barra de navegación."
+      }
+    },
+    "shadows": [
+      {
+        "name": "shadow-card-light",
+        "value": "0 2px 8px rgba(16, 36, 26, 0.06)",
+        "purpose": "Elevación ambiente suave para tarjetas, cuentas y listas agrupadas en tema claro."
+      },
+      {
+        "name": "shadow-card-dark",
+        "value": "0 2px 10px rgba(0, 0, 0, 0.24)",
+        "purpose": "Elevación ambiente para tarjetas y listas agrupadas en tema oscuro."
+      },
+      {
+        "name": "tab-plus-elevation",
+        "value": "0 4px 12px rgba(0, 0, 0, 0.22)",
+        "purpose": "Sombra del botón flotante central punzó elevado sobre la barra inferior."
+      },
+      {
+        "name": "seg-active-shadow",
+        "value": "0 1px 3px rgba(0, 0, 0, 0.12)",
+        "purpose": "Separación táctil de la pestaña activa dentro de controles segmentados."
+      },
+      {
+        "name": "hero-amount-filete",
+        "value": "2px 2px 0 var(--crimson-shadow), 4px 4px 0 var(--hero-shadow)",
+        "purpose": "Text-shadow desplazado fileteado exclusivo de la cifra monumental .hero-amount."
+      }
+    ],
+    "motion": [
+      {
+        "name": "board-nav-transition",
+        "value": "background 140ms ease, border-color 140ms ease",
+        "purpose": "Transición de hover en enlaces del tablero de revisión; el resto respeta prefers-reduced-motion: reduce (0.01ms)."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "phone-viewport",
+        "value": "390px"
+      },
+      {
+        "name": "mobile-stack",
+        "value": "899px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Button (Yerba & Crimson)",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Botón principal de confirmación en ancho completo (`46px`), en verde yerba por defecto o punzó para registrar gastos.",
+      "html": "<div style=\"display:grid;gap:10px;max-width:340px;\"><button class=\"ds-btn-primary\" type=\"button\"><svg width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.9\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"3\" y=\"5\" width=\"18\" height=\"14\" rx=\"2\"/><path d=\"m4 7 8 6 8-6\"/></svg>Enviar enlace mágico</button><button class=\"ds-btn-primary ds-btn-primary--crimson\" type=\"button\">Guardar gasto de $ 24.500</button></div>",
+      "css": ".ds-btn-primary { width: 100%; min-height: 46px; padding: 11px 16px; border-radius: 12px; border: 0; background: var(--hero-bg, #0E4D34); color: var(--hero-ink, #F6EFD2); font-family: var(--font-display, 'Bricolage Grotesque', system-ui, sans-serif); font-weight: 700; font-size: 15.5px; display: inline-flex; align-items: center; justify-content: center; gap: 8px; cursor: pointer; transition: filter 140ms ease; } .ds-btn-primary--crimson { background: var(--crimson-btn, #C8322B); color: var(--crimson-on, #FFFFFF); } .ds-btn-primary:hover { filter: brightness(1.06); } .ds-btn-primary:focus-visible { outline: 2px solid var(--gold-graphic, #9A6E00); outline-offset: 2px; }"
+    },
+    {
+      "name": "Secondary & Inline Buttons",
+      "kind": "button",
+      "refersTo": "button-secondary",
+      "description": "Acciones secundarias y en línea con altura táctil garantizada de 44px.",
+      "html": "<div style=\"display:flex;flex-wrap:wrap;gap:8px;align-items:center;\"><button class=\"ds-btn-secondary\" type=\"button\">Reenviar en 42 s</button><button class=\"ds-btn-inline\" type=\"button\">Marcar pagada</button><button class=\"ds-pill-btn\" type=\"button\">Nov 2026</button></div>",
+      "css": ".ds-btn-secondary { min-height: 44px; padding: 9px 14px; border-radius: 11px; border: 1px solid var(--border, #C8D5C5); background: var(--surface, #FFFFFF); color: var(--ink, #10241A); font-weight: 600; font-size: 13.5px; display: inline-flex; align-items: center; justify-content: center; gap: 6px; cursor: pointer; } .ds-btn-inline { min-height: 44px; padding: 8px 13px; border-radius: 9px; border: 1px solid var(--border-strong, #173526); background: var(--surface, #FFFFFF); color: var(--ink, #10241A); font-size: 12.5px; font-weight: 700; cursor: pointer; } .ds-pill-btn { min-height: 44px; padding: 8px 13px; border-radius: 999px; font-size: 12.5px; font-weight: 600; border: 1px solid var(--border, #C8D5C5); background: var(--surface, #FFFFFF); color: var(--ink, #10241A); display: inline-flex; align-items: center; gap: 5px; cursor: pointer; } .ds-btn-secondary:hover, .ds-btn-inline:hover, .ds-pill-btn:hover { border-color: var(--border-strong, #173526); } .ds-btn-secondary:focus-visible, .ds-btn-inline:focus-visible, .ds-pill-btn:focus-visible { outline: 2px solid var(--gold-graphic, #9A6E00); outline-offset: 2px; }"
+    },
+    {
+      "name": "Text Input & Search Bar",
+      "kind": "input",
+      "refersTo": "input-box",
+      "description": "Campos de captura y buscador móvil con altura táctil mínima de 44–46px, caret punzó y foco dorado.",
+      "html": "<div style=\"display:grid;gap:10px;max-width:340px;\"><input class=\"ds-input-box\" type=\"email\" value=\"lionelmagnelli@gmail.com\" aria-label=\"Correo autorizado\" /><label class=\"ds-search-bar\"><svg width=\"17\" height=\"17\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.9\" stroke-linecap=\"round\"><circle cx=\"11\" cy=\"11\" r=\"7\"/><path d=\"m20 20-3.5-3.5\"/></svg><input type=\"search\" placeholder=\"Buscar por nota, categoría o etiqueta\" aria-label=\"Buscar movimientos\" /></label></div>",
+      "css": ".ds-input-box { width: 100%; min-height: 46px; padding: 10px 13px; border-radius: 11px; border: 1.5px solid var(--border, #C8D5C5); background: var(--surface, #FFFFFF); color: var(--ink, #10241A); font-size: 15px; font-weight: 500; caret-color: var(--crimson, #C8322B); } .ds-input-box:focus-visible { outline: 2px solid var(--gold-graphic, #9A6E00); outline-offset: 2px; } .ds-search-bar { background: var(--surface, #FFFFFF); border: 1px solid var(--border, #C8D5C5); border-radius: 12px; padding: 0 12px; min-height: 44px; display: flex; align-items: center; gap: 8px; color: var(--ink-muted, #3C5647); } .ds-search-bar:focus-within { outline: 2px solid var(--gold-graphic, #9A6E00); outline-offset: 2px; } .ds-search-bar input { width: 100%; border: 0; background: transparent; color: var(--ink, #10241A); font-size: 14px; outline: none; caret-color: var(--crimson, #C8322B); }"
+    },
+    {
+      "name": "Filter & Tag Chips",
+      "kind": "chip",
+      "refersTo": "chip",
+      "description": "Píldoras de filtrado y etiquetas de 44px de alto con estado activo en oro filete.",
+      "html": "<div style=\"display:flex;flex-wrap:wrap;gap:6px;\"><button class=\"ds-chip ds-is-active\" type=\"button\">Todo</button><button class=\"ds-chip\" type=\"button\">Gastos</button><button class=\"ds-chip\" type=\"button\">Cuotas</button><button class=\"ds-chip\" type=\"button\">#casa</button></div>",
+      "css": ".ds-chip { min-height: 44px; padding: 6px 12px; border-radius: 999px; border: 1px solid var(--border, #C8D5C5); background: var(--surface-subtle, #F5F8F3); color: var(--ink, #10241A); font-size: 12.5px; font-weight: 600; display: inline-flex; align-items: center; gap: 4px; cursor: pointer; } .ds-chip.ds-is-active { background: var(--gold, #E9B62A); color: var(--gold-on, #10241A); border-color: var(--border-strong, #173526); font-weight: 700; } .ds-chip:hover { border-color: var(--border-strong, #173526); } .ds-chip:focus-visible { outline: 2px solid var(--gold-graphic, #9A6E00); outline-offset: 2px; }"
+    },
+    {
+      "name": "Status Badges (Forma + Símbolo)",
+      "kind": "chip",
+      "refersTo": "chip",
+      "description": "Indicadores de estado no dependientes de color: borde sólido + tilde en pagada; borde punteado + reloj en pendiente; borde punzó en alerta.",
+      "html": "<div style=\"display:flex;flex-wrap:wrap;gap:8px;align-items:center;\"><span class=\"ds-status-badge ds-status-badge--paid\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"m5 12.5 4.5 4.5L19 7.5\"/></svg>Pagada</span><span class=\"ds-status-badge ds-status-badge--pending\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\"><circle cx=\"12\" cy=\"12\" r=\"9\"/><path d=\"M12 7v5l3 2\"/></svg>Pendiente</span><span class=\"ds-status-badge ds-status-badge--alert\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M12 3 2.5 20h19L12 3Z\"/><path d=\"M12 10v4M12 17h.01\"/></svg>Crítico</span></div>",
+      "css": ".ds-status-badge { display: inline-flex; align-items: center; gap: 4px; padding: 3px 8px; border-radius: 999px; font-size: 11.5px; font-weight: 700; border: 1px solid transparent; white-space: nowrap; } .ds-status-badge svg { width: 12px; height: 12px; } .ds-status-badge--paid { background: var(--positive-soft, #E1F3EA); color: var(--positive, #0D6B43); border-color: var(--positive, #0D6B43); } .ds-status-badge--pending { background: var(--gold-soft, #FDF4D7); color: var(--gold-ink, #7A5800); border-color: var(--gold-ink, #7A5800); border-style: dashed; } .ds-status-badge--alert { background: var(--crimson-soft, #FCEAE9); color: var(--crimson-ink, #A6211B); border-color: var(--crimson, #C8322B); }"
+    },
+    {
+      "name": "iOS Grouped Movement List",
+      "kind": "card",
+      "refersTo": "card-surface",
+      "description": "Contenedor agrupado con filas de al menos 48px, ícono de categoría y monto tabular con signo explícito.",
+      "html": "<div class=\"ds-grouped-list\" style=\"max-width:358px;\"><div class=\"ds-list-row\"><div class=\"ds-row-main\"><span class=\"ds-cat-icon\"><svg width=\"17\" height=\"17\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.9\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M4 5h2l2.2 10h9.6l2-7H7\"/><circle cx=\"9.5\" cy=\"19\" r=\"1.2\" fill=\"currentColor\"/><circle cx=\"17\" cy=\"19\" r=\"1.2\" fill=\"currentColor\"/></svg></span><div><div class=\"ds-row-title\">Supermercado</div><div class=\"ds-row-sub\">Hoy · Billetera</div></div></div><div class=\"ds-row-amount\">− $ 38.900</div></div><div class=\"ds-list-row\"><div class=\"ds-row-main\"><span class=\"ds-cat-icon\"><svg width=\"17\" height=\"17\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.9\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"3\" y=\"6\" width=\"18\" height=\"12\" rx=\"2\"/><circle cx=\"12\" cy=\"12\" r=\"2.5\"/></svg></span><div><div class=\"ds-row-title\">Sueldo mensual</div><div class=\"ds-row-sub\">04 nov · Banco</div></div></div><div class=\"ds-row-amount ds-amount-pos\">+ $ 1.250.000</div></div></div>",
+      "css": ".ds-grouped-list { background: var(--surface, #FFFFFF); border: 1px solid var(--border, #C8D5C5); border-radius: 14px; box-shadow: var(--shadow-card, 0 2px 8px rgba(16, 36, 26, 0.06)); overflow: hidden; } .ds-list-row { display: flex; justify-content: space-between; align-items: center; gap: 10px; padding: 11px 13px; border-bottom: 1px solid var(--border, #C8D5C5); min-height: 48px; } .ds-list-row:last-child { border-bottom: 0; } .ds-row-main { display: flex; align-items: center; gap: 10px; min-width: 0; } .ds-cat-icon { width: 34px; height: 34px; border-radius: 9px; background: var(--surface-subtle, #F5F8F3); border: 1px solid var(--border, #C8D5C5); color: var(--ink, #10241A); display: inline-flex; align-items: center; justify-content: center; flex-shrink: 0; } .ds-row-title { font-size: 14px; font-weight: 600; color: var(--ink, #10241A); } .ds-row-sub { font-size: 12px; color: var(--ink-muted, #3C5647); margin-top: 1px; } .ds-row-amount { font-size: 14px; font-weight: 700; white-space: nowrap; font-variant-numeric: tabular-nums; color: var(--ink, #10241A); } .ds-amount-pos { color: var(--positive, #0D6B43); }"
+    },
+    {
+      "name": "Bottom Tab Bar + Floating Plus",
+      "kind": "nav",
+      "refersTo": "tab-bar",
+      "description": "Barra inferior fija de 5 destinos con indicador dorado activo y botón circular punzó elevado.",
+      "html": "<nav class=\"ds-tab-bar\" aria-label=\"Navegación principal\" style=\"max-width:390px;\"><button class=\"ds-tab-item ds-is-active\" type=\"button\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.9\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M3 10.5 12 3l9 7.5\"/><path d=\"M5 9.5V20h14V9.5\"/></svg>Inicio</button><button class=\"ds-tab-item\" type=\"button\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.9\" stroke-linecap=\"round\"><path d=\"M8 6h12M8 12h12M8 18h12M4 6h.01M4 12h.01M4 18h.01\"/></svg>Movimientos</button><div class=\"ds-tab-plus-wrap\"><button class=\"ds-tab-plus\" type=\"button\" aria-label=\"Cargar movimiento\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.4\" stroke-linecap=\"round\"><path d=\"M12 5v14M5 12h14\"/></svg></button></div><button class=\"ds-tab-item\" type=\"button\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.9\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M4 19h16M7 15v-4M12 15V7M17 15v-6\"/></svg>Reportes</button><button class=\"ds-tab-item\" type=\"button\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.9\" stroke-linecap=\"round\"><circle cx=\"12\" cy=\"12\" r=\"8\"/><circle cx=\"12\" cy=\"12\" r=\"4\"/><circle cx=\"12\" cy=\"12\" r=\"1\" fill=\"currentColor\"/></svg>Metas</button></nav>",
+      "css": ".ds-tab-bar { height: 80px; padding: 6px 8px 18px; background: var(--surface, #FFFFFF); border-top: 1px solid var(--border, #C8D5C5); display: grid; grid-template-columns: repeat(5, 1fr); align-items: center; margin-top: 18px; } .ds-tab-item { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 3px; min-height: 44px; font-size: 11px; font-weight: 600; color: var(--ink-muted, #3C5647); background: transparent; border: 0; padding: 0; cursor: pointer; } .ds-tab-item svg { width: 21px; height: 21px; } .ds-tab-item.ds-is-active { color: var(--ink, #10241A); font-weight: 700; } .ds-tab-item.ds-is-active::after { content: \"\"; width: 16px; height: 2.5px; border-radius: 2px; background: var(--gold, #E9B62A); margin-top: 1px; } .ds-tab-plus-wrap { display: flex; justify-content: center; align-items: center; } .ds-tab-plus { width: 52px; height: 52px; border-radius: 50%; background: var(--crimson-btn, #C8322B); color: var(--crimson-on, #FFFFFF); border: 3px solid var(--gold, #E9B62A); display: inline-flex; align-items: center; justify-content: center; margin-top: -18px; box-shadow: 0 4px 12px rgba(0, 0, 0, 0.22); cursor: pointer; } .ds-tab-plus svg { width: 24px; height: 24px; } .ds-tab-item:focus-visible, .ds-tab-plus:focus-visible { outline: 2px solid var(--gold-graphic, #9A6E00); outline-offset: 2px; }"
+    },
+    {
+      "name": "Cinta de Cuotas Futuras",
+      "kind": "custom",
+      "refersTo": "card-surface",
+      "description": "Firma visual de 6 meses de izquierda a derecha que separa confirmadas (oro sólido), proyectadas (oro suave con borde punteado) y meses críticos (punzó).",
+      "html": "<div class=\"ds-ribbon-card\" style=\"max-width:358px;\"><div class=\"ds-ribbon-chart\"><div class=\"ds-ribbon-col\"><span class=\"ds-ribbon-val ds-crit\">265k</span><div class=\"ds-ribbon-track\"><div class=\"ds-ribbon-bar ds-ribbon-bar--alert\" style=\"height:100%;\"></div></div><span class=\"ds-ribbon-mo ds-crit\">Dic</span></div><div class=\"ds-ribbon-col\"><span class=\"ds-ribbon-val\">187k</span><div class=\"ds-ribbon-track\"><div class=\"ds-ribbon-bar\" style=\"height:71%;\"></div></div><span class=\"ds-ribbon-mo\">Ene</span></div><div class=\"ds-ribbon-col\"><span class=\"ds-ribbon-val\">142k</span><div class=\"ds-ribbon-track\"><div class=\"ds-ribbon-bar ds-ribbon-bar--projected\" style=\"height:54%;\"></div></div><span class=\"ds-ribbon-mo\">Feb</span></div><div class=\"ds-ribbon-col\"><span class=\"ds-ribbon-val\">98k</span><div class=\"ds-ribbon-track\"><div class=\"ds-ribbon-bar ds-ribbon-bar--projected\" style=\"height:37%;\"></div></div><span class=\"ds-ribbon-mo\">Mar</span></div><div class=\"ds-ribbon-col\"><span class=\"ds-ribbon-val\">98k</span><div class=\"ds-ribbon-track\"><div class=\"ds-ribbon-bar ds-ribbon-bar--projected\" style=\"height:37%;\"></div></div><span class=\"ds-ribbon-mo\">Abr</span></div><div class=\"ds-ribbon-col\"><span class=\"ds-ribbon-val\">40k</span><div class=\"ds-ribbon-track\"><div class=\"ds-ribbon-bar ds-ribbon-bar--projected\" style=\"height:18%;\"></div></div><span class=\"ds-ribbon-mo\">May</span></div></div></div>",
+      "css": ".ds-ribbon-card { background: var(--surface, #FFFFFF); border: 1px solid var(--border, #C8D5C5); border-radius: 14px; box-shadow: var(--shadow-card, 0 2px 8px rgba(16, 36, 26, 0.06)); padding: 14px; } .ds-ribbon-chart { display: grid; grid-template-columns: repeat(6, 1fr); gap: 5px; align-items: end; } .ds-ribbon-col { display: flex; flex-direction: column; align-items: center; gap: 4px; } .ds-ribbon-val { font-size: 11.5px; font-weight: 700; color: var(--ink, #10241A); font-variant-numeric: tabular-nums; } .ds-ribbon-track { width: 100%; height: 58px; display: flex; align-items: flex-end; } .ds-ribbon-bar { width: 100%; border-radius: 4px 4px 0 0; border: 1.5px solid var(--border-strong, #173526); background: var(--gold, #E9B62A); } .ds-ribbon-bar--projected { background: var(--gold-soft, #FDF4D7); border: 2px dashed var(--gold-ink, #7A5800); } .ds-ribbon-bar--alert { background: var(--crimson, #C8322B); border-color: var(--crimson-ink, #A6211B); } .ds-ribbon-mo { font-size: 11.5px; font-weight: 700; color: var(--ink-muted, #3C5647); text-transform: uppercase; } .ds-crit { color: var(--crimson-ink, #A6211B); }"
+    }
+  ],
+  "narrative": {
+    "northStar": "Fileteado y yerba sobre iOS táctil",
+    "overview": "FinzApp combina la cercanía visual de un envase de yerba mate y el fileteado porteño con la claridad estructural de iOS y Apple Wallet. Un panel superior verde yerba rematado por un doble filete dorado concentra en un único importe monumental cuánto queda disponible en el mes en curso (`Te quedan este mes`), mientras debajo despliega el horizonte de cuotas futuras, los saldos por cuenta y los últimos movimientos sobre papel mate cálido en tema claro (`:root`) o tinta nocturna de bosque en tema oscuro (`[data-theme=\"dark\"]`).\n\nLa experiencia está pensada para operar con una sola mano en un viewport mobile-first (`390×844`) dentro de Safari o PWA instalada en iPhone, sin medallas, rachas ni estética genérica de plantilla bancaria. Cada cifra monetaria se alinea con numerales tabulares (`tabular-nums`) y formato argentino (`es-AR`), cada interacción principal garantiza un área táctil de `44px` o superior, y ningún estado financiero depende únicamente del color: siempre combina relleno, trazo de borde (sólido o punteado) y símbolo tipográfico o ícono SVG.",
+    "keyCharacteristics": [
+      "Jerarquía mensual en un solo número monumental (`50px`, `Bricolage Grotesque` `800`) dentro del panel verde yerba con doble filete oro.",
+      "Paleta completa en tema claro (`:root`) y tema oscuro (`[data-theme=\"dark\"]`) optimizada para lectura diurna y nocturna.",
+      "Cinta temporal horizontal de 6 meses (`Cuotas que vienen`) estrictamente de izquierda a derecha, con distinción por relleno y borde entre confirmadas, proyectadas y críticas.",
+      "Arquitectura táctil estilo iOS: listas agrupadas con divisores internos de `1px`, hojas modales emergentes con tirador (`sheet-grabber`) y barra inferior de 5 destinos con botón central circular punzó (`52px`).",
+      "Codificación redundante de estados mediante forma, trazo y símbolo (`check`, `clock`, `alert`, prefijos `+` y `−`), nunca por color aislado."
+    ],
+    "rules": [
+      {
+        "name": "The Un-Misted Yerba Anchor Rule",
+        "body": "El verde yerba (`--hero-bg`) ancla únicamente el encabezado de saldo mensual, el acceso y el fondo de hojas modales; las tarjetas de contenido permanecen sobre `--surface` para sostener contraste y separación tonal.",
+        "section": "colors"
+      },
+      {
+        "name": "The Punzó Restraint Rule",
+        "body": "El rojo punzó (`--crimson` / `--crimson-btn`) queda reservado para disparadores de captura (`+` y guardar gasto), meses de cuota críticos, banners de alerta y píldoras de interés deducido; los egresos cotidianos en listas usan `--ink` con signo `−`.",
+        "section": "colors"
+      },
+      {
+        "name": "The Tabular Money Rule",
+        "body": "Todo peso (`$ 412.300`), porcentaje (`+12,1 %`, `63 %`), fecha numérica y contador de cuotas debe usar `font-variant-numeric: tabular-nums` (`.tabular`) con separador de miles por punto y decimal por coma (`es-AR`).",
+        "section": "typography"
+      },
+      {
+        "name": "The One-Hero Shadow Rule",
+        "body": "La sombra tipográfica doble desplazada (`2px 2px 0 var(--crimson-shadow), 4px 4px 0 var(--hero-shadow)`) se aplica exclusivamente sobre `.hero-amount` y nunca sobre títulos secundarios, botones ni contenedores.",
+        "section": "typography"
+      },
+      {
+        "name": "The 44px Touch Floor Rule",
+        "body": "Todos los controles interactivos del sistema garantizan una altura táctil mínima igual o superior a `44px`: `.tab-plus` (`52px × 52px`), `.list-row` (`48px`), `.btn-primary` e `.input-box` (`46px`), y `.tab-item`, `.pill-btn`, `.btn-secondary`, `.btn-inline`, `.text-link-btn`, `.seg-btn`, `.date-pill`, `.chip` y `.search-bar` (`44px`).",
+        "section": "layout"
+      },
+      {
+        "name": "The Left-to-Right Installment Horizon Rule",
+        "body": "La cinta de cuotas futuras (`Cuotas que vienen`) se lee siempre en orden cronológico estricto de izquierda a derecha sobre 6 meses visibles desde el primer viewport de Inicio.",
+        "section": "layout"
+      },
+      {
+        "name": "The Soft-Surface / Hard-Lettering Rule",
+        "body": "Las tarjetas y controles usan exclusivamente sombras difusas suaves (`--shadow-card`, `.tab-plus`, `.seg-btn.is-active`) y bordes de `1px`–`1.5px`; las sombras duras desplazadas pertenecen únicamente a la tipografía monumental `.hero-amount`, y la separación estructural del hero usa filetes horizontales en oro (`4px` inferior más `2px` en `::after` a `-9px`).",
+        "section": "elevation"
+      },
+      {
+        "name": "The Forma + Símbolo State Rule",
+        "body": "Todo estado financiero o de progreso combina color con trazo y símbolo: los estados confirmados o pagados emplean relleno sólido y borde continuo (`1px solid var(--positive)` o `1.5px solid var(--border-strong)`) más tilde `check`; los estados pendientes o proyectados emplean relleno suave (`--gold-soft`) con borde discontinuo (`1px–2px dashed var(--gold-ink)`) más ícono `clock`; y los estados críticos emplean borde y relleno punzó con ícono `alert` o etiqueta numérica explícita.",
+        "section": "shapes"
+      }
+    ],
+    "dos": [
+      "Do mantener los 27 tokens semánticos sincronizados entre `:root` (tema claro) y `[data-theme=\"dark\"]` (tema oscuro), usando `--hero-bg` (`#0E4D34` / `#0B3B28`) como único campo verde profundo de marca.",
+      "Do aplicar la clase `.tabular` (`font-variant-numeric: tabular-nums`) y formato `es-AR` en cada monto, fecha numérica, porcentaje y contador de cuotas.",
+      "Do garantizar alturas táctiles de al menos `44px` en botones, chips, píldoras, buscador, segmentos y pestañas (`46px` en `.btn-primary` e `.input-box`, `48px` en `.list-row`, `52px` en `.tab-plus`).",
+      "Do distinguir todo estado mediante forma, estilo de borde y símbolo además de color: sólido + `check` para pagado/confirmado, punteado (`dashed`) + `clock` para pendiente/proyectado, y punzó + `alert` o etiqueta explícita para crítico.",
+      "Do dibujar íconos exclusivamente con SVG de trazo uniforme (`stroke=\"currentColor\"`, `1.9`–`2.4`, `viewBox=\"0 0 24 24\"`) y estilizar superficies del navegador (`::selection`, `caret-color`, `:focus-visible`, scrollbars y `prefers-reduced-motion`)."
+    ],
+    "donts": [
+      "Don't aplicar la sombra desplazada dura (`2px 2px 0 ..., 4px 4px 0 ...`) sobre tarjetas, botones, titulares secundarios o bloques de lista: es exclusiva de `.hero-amount`.",
+      "Don't usar `--crimson` ni `--crimson-ink` para colorear egresos comunes en listas de movimientos; los gastos ordinarios usan `--ink` con el prefijo explícito `−`.",
+      "Don't comunicar estados pagados, pendientes o críticos únicamente por color sin su borde diferencial (sólido vs `dashed`) o su ícono/prefijo asociado.",
+      "Don't invertir la lectura temporal de `Cuotas que vienen` ni desplazar el botón punzó `+` fuera de su posición central en la barra de 5 destinos.",
+      "Don't introducir gamificación (medallas, rachas, confeti), fuentes display del sistema sin `Bricolage Grotesque`, ni íconos basados en emojis o glifos Unicode."
+    ]
+  }
+}

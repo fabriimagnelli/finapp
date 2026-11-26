@@ -1,0 +1,160 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@font-face {
+  font-family: 'Bricolage Grotesque';
+  font-style: normal;
+  font-weight: 400 800;
+  font-display: swap;
+  src: url('/fonts/bricolage-latin-ext.woff2') format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+
+@font-face {
+  font-family: 'Bricolage Grotesque';
+  font-style: normal;
+  font-weight: 400 800;
+  font-display: swap;
+  src: url('/fonts/bricolage-latin.woff2') format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+:root {
+  --font-display: 'Bricolage Grotesque', system-ui, -apple-system, sans-serif;
+  --font-ui: -apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', system-ui, sans-serif;
+
+  --bg: #EEF3EA;
+  --surface: #FFFFFF;
+  --surface-subtle: #F5F8F3;
+  --ink: #10241A;
+  --ink-muted: #3C5647;
+  --border: #C8D5C5;
+  --border-strong: #173526;
+
+  --hero-bg: #0E4D34;
+  --hero-ink: #F6EFD2;
+  --hero-muted: #CBE0D2;
+  --hero-shadow: #062A1C;
+
+  --gold: #E9B62A;
+  --gold-soft: #FDF4D7;
+  --gold-ink: #7A5800;
+  --gold-graphic: #9A6E00;
+  --gold-on: #10241A;
+
+  --crimson: #C8322B;
+  --crimson-btn: #C8322B;
+  --crimson-soft: #FCEAE9;
+  --crimson-ink: #A6211B;
+  --crimson-on: #FFFFFF;
+  --crimson-shadow: #B92B25;
+
+  --positive: #0D6B43;
+  --positive-soft: #E1F3EA;
+  --positive-on: #FFFFFF;
+
+  --scrim: rgba(10, 26, 17, 0.56);
+  --shadow-card: 0 2px 8px rgba(16, 36, 26, 0.06);
+}
+
+[data-theme="dark"] {
+  --bg: #09140E;
+  --surface: #12231A;
+  --surface-subtle: #182E22;
+  --ink: #EEF4EE;
+  --ink-muted: #A4BFB0;
+  --border: #254333;
+  --border-strong: #46765C;
+
+  --hero-bg: #0B3B28;
+  --hero-ink: #F6EFD2;
+  --hero-muted: #B9D5C3;
+  --hero-shadow: #041A11;
+
+  --gold: #F0C446;
+  --gold-soft: #2B240E;
+  --gold-ink: #F5CE5E;
+  --gold-graphic: #F0C446;
+  --gold-on: #09140E;
+
+  --crimson: #E8524A;
+  --crimson-btn: #C8322B;
+  --crimson-soft: #2F1514;
+  --crimson-ink: #F37B75;
+  --crimson-on: #FFFFFF;
+  --crimson-shadow: #99221C;
+
+  --positive: #52D69A;
+  --positive-soft: #123324;
+  --positive-on: #09140E;
+
+  --scrim: rgba(3, 8, 5, 0.72);
+  --shadow-card: 0 2px 10px rgba(0, 0, 0, 0.24);
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  background-color: var(--bg);
+  color: var(--ink);
+  font-family: var(--font-ui);
+  -webkit-text-size-adjust: 100%;
+}
+
+::selection {
+  background: var(--gold);
+  color: #10241A;
+}
+
+input,
+textarea,
+select {
+  caret-color: var(--crimson);
+}
+
+*:focus-visible {
+  outline: 2px solid var(--gold-graphic);
+  outline-offset: 2px;
+}
+
+.hero-surface :focus-visible {
+  outline-color: var(--gold);
+}
+
+a {
+  text-underline-offset: 3px;
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--bg);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--border);
+  border-radius: 99px;
+}
+
+.tabular {
+  font-variant-numeric: tabular-nums;
+}
+
+.hero-amount-shadow {
+  text-shadow: 2px 2px 0 var(--crimson-shadow), 4px 4px 0 var(--hero-shadow);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
