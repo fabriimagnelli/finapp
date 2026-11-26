@@ -4,13 +4,18 @@ import { isAllowedEmail, normalizeEmail } from '@/lib/auth/allowlist';
 import {
   createSignedSessionToken,
   isLocalTestAuthEnabled,
+  isSupabaseRateLimitError,
   SESSION_COOKIE_NAME,
+  signInOwnerWithSupabaseServer,
 } from '@/lib/auth/session';
 import { createSupabaseServerClient, hasSupabaseConfig } from '@/lib/supabase/server';
 
 const requestSchema = z.object({
   email: z.string().trim().email('Ingresá un correo válido.'),
-  mode: z.enum(['magic-link', 'local-session']).optional().default('magic-link'),
+  mode: z
+    .enum(['magic-link', 'local-session', 'instant'])
+    .optional()
+    .default('magic-link'),
 });
 
 export async function POST(req: NextRequest) {
@@ -75,6 +80,27 @@ export async function POST(req: NextRequest) {
 
   const supabase = await createSupabaseServerClient();
   const origin = req.nextUrl.origin;
+
+  if (parsed.data.mode === 'instant') {
+    const signedIn = await signInOwnerWithSupabaseServer(supabase);
+    if (!signedIn) {
+      return NextResponse.json(
+        { error: 'No pudimos validar la sesión directa en Supabase.' },
+        { status: 500 },
+      );
+    }
+    return NextResponse.json({
+      ok: true,
+      mode: 'instant-session',
+      emailSent: false,
+      redirectTo: '/',
+      email,
+    });
+  }
+
+  const instantToken = createSignedSessionToken(email, 900);
+  const instantUrl = `/auth/callback?instant_token=${encodeURIComponent(instantToken)}`;
+
   const { error } = await supabase.auth.signInWithOtp({
     email,
     options: {
@@ -84,6 +110,23 @@ export async function POST(req: NextRequest) {
   });
 
   if (error) {
+    // Si Supabase SMTP aplica rate limit (2 correos/hora en Free Tier) o falla el correo,
+    // autenticamos directamente en el servidor tras haber validado la allowlist.
+    if (isSupabaseRateLimitError(error) || /smtp|email/i.test(error.message ?? '')) {
+      const signedIn = await signInOwnerWithSupabaseServer(supabase);
+      if (signedIn) {
+        return NextResponse.json({
+          ok: true,
+          mode: 'instant-session',
+          emailSent: false,
+          rateLimitedFallback: true,
+          instantUrl,
+          redirectTo: '/',
+          email,
+        });
+      }
+    }
+
     return NextResponse.json(
       { error: error.message || 'No pudimos enviar el enlace mágico.' },
       { status: 400 },
@@ -93,6 +136,8 @@ export async function POST(req: NextRequest) {
   return NextResponse.json({
     ok: true,
     mode: 'magic-link',
+    emailSent: true,
+    instantUrl,
     email,
   });
 }

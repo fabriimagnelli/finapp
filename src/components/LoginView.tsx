@@ -1,25 +1,32 @@
 'use client';
 
 import { useState } from 'react';
-import { useRouter } from 'next/navigation';
-import { CheckCircle2, Lock, Mail, AlertTriangle } from 'lucide-react';
+import { AlertTriangle, CheckCircle2, Info, Lock, Mail } from 'lucide-react';
 import { ThemeToggle } from './ThemeManager';
 
 interface LoginViewProps {
   allowLocalDirect: boolean;
   initialError?: string;
+  initialInfo?: string;
 }
 
-export function LoginView({ allowLocalDirect, initialError }: LoginViewProps) {
-  const router = useRouter();
+export function LoginView({
+  allowLocalDirect,
+  initialError,
+  initialInfo,
+}: LoginViewProps) {
   const [email, setEmail] = useState('');
   const [loading, setLoading] = useState(false);
   const [sentTo, setSentTo] = useState<string | null>(null);
+  const [instantUrl, setInstantUrl] = useState<string | null>(null);
   const [errorMsg, setErrorMsg] = useState<string | null>(initialError ?? null);
+  const [infoMsg, setInfoMsg] = useState<string | null>(initialInfo ?? null);
 
   async function handleSubmit(mode: 'magic-link' | 'local-session') {
     setErrorMsg(null);
+    setInfoMsg(null);
     setSentTo(null);
+    setInstantUrl(null);
     setLoading(true);
     try {
       const res = await fetch('/api/auth/magic-link', {
@@ -32,6 +39,8 @@ export function LoginView({ allowLocalDirect, initialError }: LoginViewProps) {
         error?: string;
         email?: string;
         mode?: string;
+        instantUrl?: string;
+        redirectTo?: string;
       };
 
       if (!res.ok) {
@@ -39,13 +48,13 @@ export function LoginView({ allowLocalDirect, initialError }: LoginViewProps) {
         return;
       }
 
-      if (data.mode === 'local-session') {
-        router.push('/');
-        router.refresh();
+      if (data.mode === 'local-session' || data.mode === 'instant-session') {
+        window.location.assign(data.redirectTo ?? '/');
         return;
       }
 
       setSentTo(data.email ?? email);
+      setInstantUrl(data.instantUrl ?? null);
     } catch {
       setErrorMsg('No pudimos conectarnos con el servidor. Intentá de nuevo.');
     } finally {
@@ -116,6 +125,16 @@ export function LoginView({ allowLocalDirect, initialError }: LoginViewProps) {
             )}
           </form>
 
+          {infoMsg && (
+            <div
+              role="status"
+              className="bg-gold-soft border border-gold-ink rounded-[14px] p-3.5 flex items-start gap-2.5"
+            >
+              <Info className="w-5 h-5 text-gold-ink shrink-0 mt-0.5" />
+              <p className="text-[13px] text-ink font-medium">{infoMsg}</p>
+            </div>
+          )}
+
           {errorMsg && (
             <div
               role="alert"
@@ -134,7 +153,7 @@ export function LoginView({ allowLocalDirect, initialError }: LoginViewProps) {
           {sentTo && (
             <div
               role="status"
-              className="bg-positive-soft border border-positive rounded-[14px] p-4 flex flex-col gap-2"
+              className="bg-positive-soft border border-positive rounded-[14px] p-4 flex flex-col gap-3"
             >
               <div className="flex items-start gap-2.5">
                 <CheckCircle2 className="w-5 h-5 text-positive shrink-0 mt-0.5" />
@@ -143,10 +162,19 @@ export function LoginView({ allowLocalDirect, initialError }: LoginViewProps) {
                     Te enviamos el enlace a tu correo
                   </strong>
                   <span className="block text-[13px] text-ink-muted mt-0.5">
-                    Revisá {sentTo} y tocá el botón del mensaje para entrar directo en este iPhone.
+                    Revisá {sentTo} o tocá el botón debajo para abrir la sesión en este dispositivo.
                   </span>
                 </div>
               </div>
+              {instantUrl && (
+                <button
+                  type="button"
+                  onClick={() => window.location.assign(instantUrl)}
+                  className="w-full min-h-[44px] px-4 py-2 rounded-xl bg-hero-bg text-hero-ink font-display font-bold text-sm"
+                >
+                  Abrir enlace mágico ahora
+                </button>
+              )}
             </div>
           )}
 

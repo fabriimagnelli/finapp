@@ -1,4 +1,4 @@
-import { NextResponse } from 'next/server';
+import { NextRequest, NextResponse } from 'next/server';
 import { getAuthorizedSession, SESSION_COOKIE_NAME } from '@/lib/auth/session';
 import { createSupabaseServerClient, hasSupabaseConfig } from '@/lib/supabase/server';
 
@@ -14,7 +14,7 @@ export async function GET() {
   });
 }
 
-export async function DELETE() {
+export async function DELETE(req: NextRequest) {
   if (hasSupabaseConfig()) {
     try {
       const supabase = await createSupabaseServerClient();
@@ -26,5 +26,16 @@ export async function DELETE() {
 
   const res = NextResponse.json({ ok: true });
   res.cookies.delete(SESSION_COOKIE_NAME);
+
+  // Limpiar explícitamente cualquier cookie de sesión Supabase residual
+  for (const cookie of req.cookies.getAll()) {
+    if (cookie.name.startsWith('sb-')) {
+      res.cookies.set(cookie.name, '', {
+        path: '/',
+        maxAge: 0,
+      });
+    }
+  }
+
   return res;
 }

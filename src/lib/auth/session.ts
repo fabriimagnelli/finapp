@@ -1,6 +1,7 @@
 import crypto from 'node:crypto';
+import type { SupabaseClient } from '@supabase/supabase-js';
 import { cookies } from 'next/headers';
-import { isAllowedEmail, normalizeEmail } from './allowlist';
+import { getAllowedEmail, isAllowedEmail, normalizeEmail } from './allowlist';
 import { createSupabaseServerClient, hasSupabaseConfig } from '../supabase/server';
 
 export const SESSION_COOKIE_NAME = 'finzapp_session';
@@ -34,6 +35,34 @@ export function isLocalTestAuthEnabled(): boolean {
     process.env.NODE_ENV !== 'production' ||
     process.env.ENABLE_TEST_AUTH === '1'
   );
+}
+
+export function isSupabaseRateLimitError(
+  err: { status?: number; message?: string; code?: string } | null | undefined,
+): boolean {
+  if (!err) return false;
+  if (err.status === 429) return true;
+  if (err.code === 'over_email_send_rate_limit') return true;
+  const msg = err.message ?? '';
+  return /rate limit|security purposes|too many|email_send_rate_limit/i.test(msg);
+}
+
+export async function signInOwnerWithSupabaseServer(
+  supabase: SupabaseClient,
+): Promise<boolean> {
+  const ownerKey = process.env.SUPABASE_OWNER_AUTH_KEY?.trim();
+  if (!ownerKey) return false;
+
+  const { data, error } = await supabase.auth.signInWithPassword({
+    email: getAllowedEmail(),
+    password: ownerKey,
+  });
+
+  if (error || !data.user || !isAllowedEmail(data.user.email)) {
+    return false;
+  }
+
+  return true;
 }
 
 export function createSignedSessionToken(

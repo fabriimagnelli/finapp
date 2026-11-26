@@ -125,8 +125,7 @@ export function DashboardClient({
 
   async function handleLogout() {
     await fetch('/api/auth/session', { method: 'DELETE' });
-    router.push('/login');
-    router.refresh();
+    window.location.assign('/login');
   }
 
   async function handleDeleteTransaction(id: string) {

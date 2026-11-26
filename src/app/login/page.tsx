@@ -7,7 +7,7 @@ export const dynamic = 'force-dynamic';
 export default async function LoginPage({
   searchParams,
 }: {
-  searchParams: Promise<{ error?: string }>;
+  searchParams: Promise<{ error?: string; info?: string }>;
 }) {
   const session = await getAuthorizedSession();
   if (session.ok) {
@@ -21,10 +21,16 @@ export default async function LoginPage({
     missing_code: 'Falta el código de verificación en el enlace.',
   };
 
+  const infoMap: Record<string, string> = {
+    use_instant:
+      'El enlace se abrió desde otra app o ya venció. Ingresá tu correo acá mismo y tocá «Enviar enlace mágico».',
+  };
+
   return (
     <LoginView
       allowLocalDirect={isLocalTestAuthEnabled()}
       initialError={params.error ? errorMap[params.error] : undefined}
+      initialInfo={params.info ? infoMap[params.info] : undefined}
     />
   );
 }
